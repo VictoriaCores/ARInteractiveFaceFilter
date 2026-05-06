@@ -1,29 +1,18 @@
-# Descrición
+# Cambios en  AR Interacive Face Filter
 
-Emprega este arquivo para describir os cambios do teu proxecto.
+## Escena AR Interactive Face Filter
 
-Utiliza o formato en markdown coas marcas básicas que aparecen no seguinte exemplo:
+- Añadí un modelo de un bigote a la carpeta de Assets/_ARInteractiveFaceFilter/Meshes.
 
-# Título principal
-## Subtítulo
+- Añadí un *sprite* de una cara con un bigote a la carpeta de Assets/_ARInteractiveFaceFilter/Sprites.
+    - Este *asset* fue utilizado para el botón de la interfaz que activa el bigote.
 
-Texto normal con **negriña** e *cursiva*.
+- Hice una versión del *sprite* UI_Icon_Glasses, llamada UI_Icon_GlassesHighlighted, a esta versión
+    le añadí el botón que representa al mostacho y les añadí un borde rojo para resaltar el accesorio
+    seleccionado y, en el caso de las pruebas desde Unity, sobré cuál está el ratón.
 
-- Lista 1
-- Lista 2
+- Añadí el modelo del bigote al *prefab* *GlassesGroup*, le coloqué la etiqueta "Moustache" y en
+    el componente MeshController del FilterController añadí la etiqueta para que, al presionar el
+    botón de la interfaz, se active la malla del bigote.
 
-[Ligazón](https://exemplo.com)
-
-
-```csharp
-using UnityEngine;
-
-public class OlaMundo : MonoBehaviour
-{
-    void Start()
-    {
-        Debug.Log("Ola, mundo desde C#!");
-    }
-}
-
-```
+- Debido a la incompatibilidad de dispositivos, la aplicación no fue probada fuera del entorno de Unity.
